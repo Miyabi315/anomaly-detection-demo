@@ -1,4 +1,7 @@
 streamlit>=1.44,<2
 anomalib>=1.2,<2
+lightning>=2.2,<3
+torch>=2.2,<3
+torchvision>=0.17,<1
 opencv-python-headless>=4.10,<5
 Pillow>=10,<12

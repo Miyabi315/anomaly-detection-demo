@@ -1,0 +1,15 @@
+project:
+  name: anomaly-detection-demo
+
+data:
+  dataset: mvtec_ad
+  category: hazelnut
+  root: data/mvtec_ad
+  train_dir: data/mvtec_ad/hazelnut/train/good
+  test_dir: data/mvtec_ad/hazelnut/test
+  ground_truth_dir: data/mvtec_ad/hazelnut/ground_truth
+
+demo:
+  normal_examples: 2
+  anomaly_examples: 3
+  threshold: 0.5
